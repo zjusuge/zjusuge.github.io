@@ -1,3 +1,17 @@
+- number: CN118262481B
+  year: '2026'
+  status: Granted
+  title: Early Warning and Mitigation Method for Debris Flow Disasters in Small Watersheds
+  title_zh: 小流域泥石流灾害早期预警方法、减灾方法
+  authors: X. Wang, H. Sun, Y. Yu, W. Ge, R. Tang, K. Zhang, T. Ma, H. Chen, R. Luo, Tianlong Wang
+  country: China
+  patent_number: ZL202410423939.2
+  patent_holder: Zhejiang University
+  certificate_number: '9380154'
+  application_date: '2024-04-09'
+  grant_date: '2026-10-30'
+  link_label: Grant certificate
+  url: https://zjusuge.github.io/assets/files/patents/CN118262481B-grant-certificate.pdf
 - number: CN117854239B
   year: '2026'
   status: Granted
@@ -17,13 +31,6 @@
   authors: H. Sun, X. Wang, Tianlong Wang, R. Tang, R. Luo
   country: Japan; application 2024-017304
   url: https://patents.google.com/patent/JP2025113090A/en
-- number: CN118262481A
-  year: '2024'
-  status: Published application
-  title: Early Warning and Mitigation Method for Debris Flow Disasters in Small Watersheds
-  authors: X. Wang, H. Sun, S. Shao, R. Luo, Tianlong Wang
-  country: China
-  url: https://patents.google.com/patent/CN118262481A/en
 - number: CN116757323A
   year: '2023'
   status: Published application

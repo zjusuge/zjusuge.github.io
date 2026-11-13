@@ -29,6 +29,10 @@ for work in data['home']['selected']:
 cv_ids=data['cv']['selected_publications']
 require(len(cv_ids)==len(set(cv_ids)),'Duplicate CV selection')
 require(set(cv_ids)<=ids,'Unknown selected CV publication')
+coauthored_ids=data['cv'].get('coauthored_publications',[])
+require(len(coauthored_ids)==len(set(coauthored_ids)),'Duplicate coauthored CV selection')
+require(set(coauthored_ids)<=ids,'Unknown coauthored CV publication')
+require(not set(coauthored_ids)&set(cv_ids),'Coauthored CV selection overlaps lead-author selection')
 require(set(data['cv']['selected_reviewing'])<=set(data['service']['reviewing']),'Selected CV reviewing must match service records')
 require(bool(data['honors']),'Honor record must not be empty')
 patent_numbers=set()

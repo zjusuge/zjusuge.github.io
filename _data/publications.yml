@@ -1,3 +1,16 @@
+- id: paper-pier-hydrographs
+  year: 2026
+  title: Numerical bed response around a circular bridge pier under short hydrographs with equal time-integrated inlet velocity and different peak times
+  authors: Junfeng Shi*, Changhai Han, Tianlong Wang
+  venue: Frontiers in Earth Science, 14, 1993608.
+  type: Journal article
+  topic: Hydrology
+  status: Published
+  published_date: '2026-11-11'
+  cv_role: Third author
+  links:
+  - label: DOI
+    url: https://doi.org/10.3389/feart.2026.1993608
 - id: paper-bwsd
   year: 2026
   title: 'Basin water storage degree for risk-informed debris-flow warning support: A forward-looking
