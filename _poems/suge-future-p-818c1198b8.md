@@ -4,7 +4,7 @@ title: 七律·甲辰元日贻友琼琚华章
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 42
+order: 43
 key: p-818c1198b8
 part: 辑二
 chapter: 篇一：七律

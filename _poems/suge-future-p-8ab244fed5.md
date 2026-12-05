@@ -4,7 +4,7 @@ title: 星洲邂逅
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 41
+order: 42
 key: p-8ab244fed5
 part: 辑一
 chapter: |

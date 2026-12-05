@@ -4,7 +4,7 @@ title: 京都切片（一）·雾锁千门
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 22
+order: 23
 key: p-eecfd99028
 part: 辑一
 chapter: 篇二：旅人

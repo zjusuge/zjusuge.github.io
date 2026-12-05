@@ -4,7 +4,7 @@ title: 东京切片·倾盆大雨
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 20
+order: 21
 key: p-71bddfb7bc
 part: 辑一
 chapter: 篇二：旅人

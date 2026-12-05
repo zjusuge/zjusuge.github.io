@@ -6,7 +6,7 @@ title: |2-
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 43
+order: 44
 key: p-8fef816176
 part: 辑二
 chapter: 篇一：七律

@@ -4,7 +4,7 @@ title: 在她指尖停了一秒
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 32
+order: 33
 key: p-6410b35b3f
 part: 辑一
 chapter: 篇三：交织

@@ -4,7 +4,7 @@ title: 京都切片（二）·风起川上
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 23
+order: 24
 key: p-067802c80d
 part: 辑一
 chapter: 篇二：旅人

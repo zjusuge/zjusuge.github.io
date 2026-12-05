@@ -4,7 +4,7 @@ title: 狮城通信（一）
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 25
+order: 26
 key: p-f62799e070
 part: 辑一
 chapter: 篇二：旅人

@@ -4,7 +4,7 @@ title: 十一月的风
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 38
+order: 39
 key: p-e6bd1333dd
 part: 辑一
 chapter: |

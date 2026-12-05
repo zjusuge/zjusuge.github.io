@@ -4,7 +4,7 @@ title: The Pendulum
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 37
+order: 38
 key: p-1159debba8
 part: 辑一
 chapter: |
