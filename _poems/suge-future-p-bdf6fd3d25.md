@@ -6,7 +6,7 @@ title: |2-
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 47
+order: 50
 key: p-bdf6fd3d25
 part: 辑二
 chapter: 篇三：词章
