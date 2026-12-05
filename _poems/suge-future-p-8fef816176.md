@@ -9,7 +9,7 @@ book_status: 写作中 · 暂定名
 order: 43
 key: p-8fef816176
 part: 辑二
-chapter: 篇一：律诗
+chapter: 篇一：七律
 form: 律诗
 permalink: /poetry/suge-future/p-8fef816176/
 verse: |-

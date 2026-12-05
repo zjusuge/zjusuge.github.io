@@ -4,10 +4,10 @@ title: 七律·归舟
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 51
+order: 45
 key: p-20260928gz
-part: 新作
-chapter: 新作
+part: 辑二
+chapter: 篇一：七律
 form: 律诗
 written_date: '2026-09-28'
 permalink: /poetry/suge-future/p-20260928gz/
