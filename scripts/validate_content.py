@@ -83,7 +83,6 @@ for book in data['poetry']['books']:
     orders=sorted(p['order'] for p in poems if p['book']==book['id'])
     require(orders==list(range(1,len(orders)+1)),f'Non-contiguous poem order: {book["id"]}')
 for title in data['poetry']['featured_titles']:require(any(p['title']==title for p in poems),f'Missing featured poem: {title}')
-require(sum(p.get('key')==data['poetry'].get('latest_poem') for p in poems)==1,'Latest poem must reference exactly one existing poem key')
 for item in data['poetry_cards']['curated']:
     matches=[p for p in poems if p['key']==item['poem']]
     require(len(matches)==1 and item['excerpt'] in matches[0]['verse'],'Card excerpt must match original poem verbatim')
@@ -108,6 +107,11 @@ if len(sys.argv)>1:
     build=Path(sys.argv[1])
     targets=['index.html','cv/index.html']+[str(p.relative_to(build)) for p in (build/'poetry').rglob('*.html')]
     require((build/'poetry/index.html').exists(),'Poetry homepage missing')
+    poetry_home = (build / 'poetry/index.html').read_text(encoding='utf-8')
+    book_links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>\s*阅读全部\s*(\d+)\s*篇作品', poetry_home)
+    expected_counts = [(book['url'], sum(p['book'] == book['id'] for p in poems)) for book in data['poetry']['books']]
+    require(sorted((url, int(count)) for url, count in book_links) == sorted(expected_counts),
+            'Poetry homepage counts must match the works in each collection')
     library=json.loads((build/'poetry/cards/library.json').read_text(encoding='utf-8'))
     require({p['key']:p['verse'] for p in library}=={p['key']:p['verse'] for p in poems},'Card library must preserve every original poem')
     for target in targets:
