@@ -4,7 +4,7 @@ title: 富士山切片·湖底之雪
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 21
+order: 22
 key: p-a0c1302949
 part: 辑一
 chapter: 篇二：旅人

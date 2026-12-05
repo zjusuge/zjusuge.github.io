@@ -6,7 +6,7 @@ title: |2-
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 24
+order: 25
 key: p-f4f3f427da
 part: 辑一
 chapter: 篇二：旅人

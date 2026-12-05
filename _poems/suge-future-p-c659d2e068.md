@@ -4,7 +4,7 @@ title: 光行二十四：搭子生活
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 40
+order: 41
 key: p-c659d2e068
 part: 辑一
 chapter: |

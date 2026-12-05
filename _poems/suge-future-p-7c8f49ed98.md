@@ -4,7 +4,7 @@ title: 初见阿那亚
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 17
+order: 18
 key: p-7c8f49ed98
 part: 辑一
 chapter: 篇二：旅人

@@ -4,7 +4,7 @@ title: 坦荡荡的爱
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 39
+order: 40
 key: p-66efd168d8
 part: 辑一
 chapter: |

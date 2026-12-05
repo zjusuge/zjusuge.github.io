@@ -4,7 +4,7 @@ title: 吉隆坡印象
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 29
+order: 30
 key: p-52797cae69
 part: 辑一
 chapter: 篇二：旅人

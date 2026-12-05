@@ -4,7 +4,7 @@ title: 青岛笙歌
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 30
+order: 31
 key: p-8de079dbce
 part: 辑一
 chapter: 篇二：旅人

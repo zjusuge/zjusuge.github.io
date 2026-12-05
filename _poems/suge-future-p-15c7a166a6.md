@@ -4,7 +4,7 @@ title: 跌入仙本那
 book: suge-future
 book_title: 苏格未来
 book_status: 写作中 · 暂定名
-order: 28
+order: 29
 key: p-15c7a166a6
 part: 辑一
 chapter: 篇二：旅人
