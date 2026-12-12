@@ -17,16 +17,6 @@
   status: Under review
   status_as_of: '2026-09-22'
   code: https://github.com/zjusuge/hydrological-readiness-forecasting
-- id: manuscript-rsrl
-  contribution: Robust motion-state estimation and hydrology-informed residual learning with sequential
-    prediction intervals.
-  title: Robust state estimation and hydrology-informed residual learning for landslide velocity forecasting
-    with prequential prediction intervals
-  authors: Tianlong Wang, Jian Chu, Hao Yang, Hongyue Sun*
-  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards'
-  status: Under review
-  status_as_of: '2026-09-22'
-  code: https://github.com/zjusuge/RSRL-HU
 - id: manuscript-tabpfn
   contribution: Combining sediment-source information and a pretrained tabular model for small-sample
     volume prediction.

@@ -153,8 +153,9 @@ redirect_from:
           </a>
         </div>
 
+        {% assign accepted_papers = site.data.publications | where: 'status', 'Accepted' %}
         <div class="research-snapshot" role="group" aria-label="Research record">
-          <a href="#publications"><strong>{{ site.data.publications | size }}</strong><span>Published papers</span></a>
+          <a href="#publications"><strong>{{ site.data.publications | size | minus: accepted_papers.size }}</strong><span>Published papers</span></a>
           <a href="#current-research"><strong>{{ site.data.manuscripts | size }}</strong><span>Manuscripts under review</span></a>
           <a href="#research-software"><strong>{{ site.data.software | size }}</strong><span>Open-source software</span></a>
           <a href="#patents"><strong>{{ site.data.patents | size }}</strong><span>Patent records</span></a>
@@ -537,6 +538,9 @@ redirect_from:
         <p class="eyebrow">02 / Research output</p>
         <h2 id="publications-title">Publications</h2>
         <p>Journal articles and conference papers.</p>
+        {% if accepted_papers.size > 0 %}
+        <p class="small">{{ site.data.publications | size | minus: accepted_papers.size }} published · {{ accepted_papers.size }} accepted</p>
+        {% endif %}
         <p class="small">
           <strong>Bold</strong>: my name.<br>
           <sup>*</sup>: corresponding author, where indicated.
@@ -592,11 +596,11 @@ redirect_from:
           <li class="publication" id="{{ paper.id | escape }}" data-year="{{ paper.year }}" data-topic="{{ paper.topic | escape }}">
             <div class="paper-year"><time datetime="{{ paper.year }}">{{ paper.year }}</time></div>
             <article class="paper-body">
-              <p class="paper-type">{{ paper.topic | escape }}{% if paper.type == 'Conference paper' %} · Conference paper{% endif %}</p>
-              <h3>{% if paper.links.size > 0 %}<a href="{{ paper.links[0].url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+              <p class="paper-type">{% if paper.status == 'Accepted' %}Accepted {{ paper.accepted_date | date: '%-d %B %Y' }} · {% endif %}{{ paper.topic | escape }}{% if paper.type == 'Conference paper' %} · Conference paper{% endif %}</p>
+              <h3>{% if paper.links.size > 0 and paper.links[0].pending != true %}<a href="{{ paper.links[0].url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
               <p class="paper-authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p>
               <p class="paper-venue">{{ paper.venue | escape }}</p>
-              <div class="paper-links">{% for link in paper.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }} ↗</a>{% endfor %}</div>
+              <div class="paper-links">{% include paper-links.html paper=paper %}</div>
             </article>
           </li>
           {% endfor %}

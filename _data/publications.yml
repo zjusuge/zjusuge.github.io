@@ -1,3 +1,21 @@
+- id: paper-rsrl
+  year: 2026
+  title: Robust state estimation and hydrology-informed residual learning for landslide displacement forecasting
+  authors: Tianlong Wang, Jian Chu, Hao Yang, Hongyue Sun*
+  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards'
+  type: Journal article
+  topic: Geotechnics
+  status: Accepted
+  accepted_date: '2026-12-11'
+  cv_role: First author
+  links:
+  - label: DOI
+    url: https://doi.org/10.1080/17499518.2026.2779854
+    pending: true
+  - label: Code
+    url: https://github.com/zjusuge/RSRL-HU
+  - label: Data record (restricted)
+    url: https://doi.org/10.5281/zenodo.21916040
 - id: paper-pier-hydrographs
   year: 2026
   title: Numerical bed response around a circular bridge pier under short hydrographs with equal time-integrated inlet velocity and different peak times

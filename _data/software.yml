@@ -28,16 +28,16 @@
     information.
 - name: RSRL-HU
   category: Landslide forecasting
-  description: One-day-ahead landslide velocity forecasting combining robust motion-state estimation, groundwater
-    forecasts, hydrology-informed residual learning and sequential prediction intervals.
+  description: RSRL-HU combines robust state estimation with groundwater information and residual learning
+    to forecast next-day landslide displacement rates and provide prediction intervals.
   tags:
   - Hydrology-informed learning
   - Uncertainty quantification
   links:
   - label: Repository
     url: https://github.com/zjusuge/RSRL-HU
-  cv_description: One-day-ahead landslide velocity forecasts with hydrology-informed residual learning and sequential
-    intervals.
+  cv_description: Next-day landslide displacement rate forecasts with hydrology-informed residual learning and
+    prediction intervals.
 - name: Hydrological Readiness Forecasting
   category: Early-warning support
   description: Calibrated probabilities of warning-relevant hydrological states over the next three days in small

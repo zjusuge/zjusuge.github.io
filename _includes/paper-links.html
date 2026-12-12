@@ -1,0 +1,7 @@
+{% for link in include.paper.links %}
+  {% if link.pending %}
+    <span>DOI: {{ link.url | remove_first: 'https://doi.org/' | escape }}</span>
+  {% else %}
+    <a href="{{ link.url | escape }}">{{ link.label | escape }} ↗</a>
+  {% endif %}
+{% endfor %}
