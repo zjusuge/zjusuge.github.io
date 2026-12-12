@@ -18,9 +18,25 @@ description: "Research CV: physics-informed and explainable learning for hydrolo
 <body><main class="cv"><nav class="cv-nav" aria-label="CV navigation"><a href="{{ '/' | relative_url }}">← Academic homepage</a><div class="cv-actions"><a href="{{ '/assets/files/Tianlong_Wang_CV.pdf' | relative_url }}?v={{ site.data.profile.cv_download_version | escape }}" download>Download PDF</a><a href="{{ '/assets/files/Tianlong_Wang_CV.docx' | relative_url }}?v={{ site.data.profile.cv_download_version | escape }}" download>Download Word</a><button id="print-cv" type="button" hidden>Print / Save as PDF</button></div></nav>
 <div class="cv-page"><header><h1>{{ site.data.profile.name | escape }}</h1><p class="subtitle">PhD candidate · Zhejiang University</p><p class="contact"><a href="mailto:{{ site.data.profile.email | escape }}">{{ site.data.profile.email | escape }}</a> · <a href="{{ '/' | relative_url }}">Academic homepage</a>{% for profile in site.data.profiles %} · <a href="{{ profile.url | escape }}">{{ profile.label | escape }}</a>{% endfor %}</p></header>
 {% if site.data.profile.seeking_postdoc %}<p class="opportunity">Seeking postdoctoral opportunities · Expected PhD completion: {{ site.data.profile.graduation | escape }} · Available from {{ site.data.profile.available_from | escape }}</p>{% endif %}
+{% assign accepted_papers = site.data.publications | where: 'status', 'Accepted' %}
 <section class="profile"><h2>Research profile</h2><p>{{ site.data.cv.profile | escape }}</p>{% include cv-research-summary.html %}</section>
 <section><h2>Education</h2>{% for item in site.data.education %}<div class="entry"><h3>{{ item.institution | escape }} <span class="muted">· {{ item.period | escape }}</span></h3><p>{{ item.degree | escape }} · {{ item.department | escape }}</p><p class="muted">Supervisor: <a href="{{ item.supervisor_url | escape }}">{{ item.supervisors | escape }}</a></p></div>{% endfor %}</section>
 <section><h2>Research competencies</h2><ul class="strengths">{% for item in site.data.cv.strengths %}<li><strong>{{ item.title | escape }}:</strong> {{ item.text | escape }}</li>{% endfor %}</ul></section>
+{% if accepted_papers.size > 0 %}
+<section class="cv-accepted">
+  <h2>Accepted for publication · {{ accepted_papers.size }}</h2>
+  <ol class="publications">
+    {% for paper in accepted_papers %}
+    <li id="{{ paper.id | escape }}">
+      <strong>{{ paper.title | escape }}</strong>
+      <p class="authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p>
+      <p class="status">{{ paper.venue | escape }} · Accepted {{ paper.accepted_date | date: '%-d %B %Y' }}</p>
+      <p class="pub-links">{% include paper-links.html paper=paper %}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
 <section class="cv-manuscripts"><h2>Manuscripts under review · {{ site.data.cv.selected_manuscripts | size }}</h2><ol class="publications manuscript-list">{% for paper in site.data.manuscripts %}{% if site.data.cv.selected_manuscripts contains paper.id %}<li id="{{ paper.id | escape }}"><strong>{{ paper.title | escape }}</strong><p class="authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p><p class="status">{{ paper.venue | escape }} · {{ paper.status | escape }}</p></li>{% endif %}{% endfor %}</ol></section></div>
 <div class="cv-page"><p class="page-label">Tianlong Wang · Research CV</p>
 <section><h2>Published papers (first or corresponding author) · {{ site.data.cv.selected_publications | size }}</h2><ol class="publications selected-publications">{% for paper in site.data.publications %}{% if site.data.cv.selected_publications contains paper.id %}<li><strong>{{ paper.title | escape }}</strong><p class="authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p><p>{{ paper.venue | escape }} · {{ paper.year }}{% for link in paper.links %} · <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</p></li>{% endif %}{% endfor %}</ol></section>{% if site.data.cv.coauthored_publications.size > 0 %}<section><h2>Selected co-authored publications</h2><ol class="publications coauthored-publications">{% for paper in site.data.publications %}{% if site.data.cv.coauthored_publications contains paper.id %}<li><strong>{{ paper.title | escape }}</strong><p class="authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p><p>{{ paper.venue | escape }} · {{ paper.year }}{% for link in paper.links %} · <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</p></li>{% endif %}{% endfor %}</ol></section>{% endif %}<section class="recognition"><h2>Honors &amp; awards · {{ site.data.honors | size }} records</h2>{% for award in site.data.honors %}<div class="award"><p><strong>{{ award.title | escape }}</strong> · {{ award.year | escape }}</p><p>{{ award.context | escape }}</p></div>{% endfor %}</section></div>

@@ -92,8 +92,8 @@ ongoing:
   link: https://github.com/zjusuge/hydropiml-rs-fengshuwan-case
   link_label: HydroPIML-RS code
 - title: Prediction with sparse observations
-  description: Exploring tabular foundation models for debris-flow volume and hydrology-informed residual
-    learning for landslide velocity, with prediction intervals.
+  description: We use tabular foundation models to estimate debris-flow volume and hydrology-informed
+    residual learning to forecast next-day landslide displacement rates.
   boundary: ''
   link: https://github.com/zjusuge/TabPFNv2.5-DebrisFlow
   link_label: Volume benchmark code
