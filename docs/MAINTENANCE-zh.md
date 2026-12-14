@@ -37,16 +37,16 @@
 
 - `authors` 是普通文字；名字写为 `Tianlong Wang` 会自动加粗，`*` 会显示为通讯作者标记。只按论文原文标记作者身份。
 - `topic` 可选 `Debris flows`、`Hydrology`、`Geotechnics`、`Algorithms`；会议论文的 `type` 为 `Conference paper`。
-- 外审手稿放在 `_data/manuscripts.yml`，主页展开列表和 CV 共用。`status` 用 `Under review` 或 `Under review following revision`，`status_as_of` 保存作者记录日期（YYYY-MM-DD）。不要将外审文章列为已发表。文章发表后移至 `publications.yml` 并删除原手稿记录，避免重复。
+- 外审手稿放在 `_data/manuscripts.yml`，仅在在线 CV 展示。`status` 用 `Under review` 或 `Under review following revision`，`status_as_of` 保存作者记录日期（YYYY-MM-DD）。不要将外审文章列为已发表。文章发表后移至 `publications.yml` 并删除原手稿记录，避免重复。
 - `_data/home.yml` 的 `ongoing` 只维护研究方向摘要；不是投稿状态清单。准备中的工作不写成外审。
 - CV 研究简介、可入职日期、更新时间维护在 `_data/profile.yml` 的 `research_profile`、`available_from`、`cv_updated`。内容更新后使用 `/cv/` 的 Print / Save as PDF 重新导出并检查分页，旧 PDF 不会自动更新。
 - CV 精选论文、研究能力、技能和荣誉在 `_data/cv.yml`。论文使用 `selected_publications` 引用已有 ID，作者角色在 `publications.yml` 的 `cv_role` 中维护；完整主页论文列表不受精选范围影响。
 - 在审研究的简短贡献说明在 `manuscripts.yml` 的 `contribution` 中维护，状态旁显示 `status_as_of`，不能将简历更新日期当成重新确认投稿状态的日期。打印版采用三页分区，需检查是否出现溢出页。
-- 软件在 CV 中的简短说明使用 `software.yml` 的 `cv_description`；主页继续展示完整 `description`。可下载 PDF 位于 `assets/files/Tianlong_Wang_CV.pdf`，每次修改后须重新导出并替换。
+- 软件在 CV 中的简短说明使用 `software.yml` 的 `cv_description`；首页保留论文条目内的代码链接和个人 GitHub 入口。可下载 PDF 位于 `assets/files/Tianlong_Wang_CV.pdf`，每次修改后须重新导出并替换。
 - CV 不单列 Technical skills；主页与 CV 的四项精选荣誉统一在 `_data/honors.yml` 中维护年份、名称与授予机构/赛事说明；`selected_reviewing` 必须是 `service.yml` 现有期刊的子集。项目职责摘要在 `funding.yml` 的 `cv_contribution` 中维护，只写能由项目和成果材料支持的研究职责。
 - 桌面及打印版研究简介采用两端对齐；手机端简介及各端论文、日期和列表保留左对齐。CV 直接显示论文作者列表，不额外注明第一作者；投稿状态保留，记录日期在数据中维护，不作为页面注释显示。
-- 要更换三篇代表作，修改 `_data/home.yml` 的 `selected`。`paper_id` 必须对应论文的 `id`；同时更新代表作标题、年份和期刊说明。
-- 代表作目前采用纯文字卡片，不展示论文原图。学术主页顶部 `Poetry` 链接进入诗歌站，诗歌站顶部 `学术主页` 链接返回。
+- 首页研究方向通过 `_data/home.yml` 的 `research.topics[].link` 直接链接论文 ID。原 `selected` 和 `ongoing` 数据保留备查，首页不再展示。
+- 学术主页顶部 `Poetry` 链接进入诗歌站，诗歌站顶部 `学术主页` 链接返回。
 - 教育与导师链接在 `_data/education.yml`，`supervisor_url` 为学校个人主页。主页与 CV 共用数据，目前只展示浙大博士和 NTU 联培经历。
 - 审稿期刊在 `_data/service.yml` 的 `reviewing` 中新增一行，主页与 CV 会同步更新。
 - 诗歌网站位于 `/poetry/`；作品维护见 [诗歌网站维护说明](POETRY-zh.md)。
@@ -84,7 +84,7 @@
 
 ## 其他内容
 
-- `_data/home.yml`：研究方向、代表工作和当前稿件研究；科研主线不是论文数量统计。
+- `_data/home.yml`：个人介绍和研究方向。
 - `_data/education.yml`：教育信息，同时用于主页和 CV。
 - `_data/service.yml`：英文 CV 的期刊审稿及学会会员。
 - `_pages/about.html`：版式及较少变动的荣誉、专利、其他经历。
@@ -109,5 +109,5 @@ bundle exec jekyll serve
 
 - 优秀博士论文资助 825011A：中文 CV 与旧主页的起止月份和结题状态不一致，新版仅保留一致的 2025–2026 年与金额。
 - SWAT-ML-SHAP 作者身份：按提供的论文 PDF，孙红月为通讯作者；未沿用中文 CV 给王天龙加星的写法。
-- 当前稿件只标记为 `Current research / Manuscripts`，未推断其最新投稿或录用状态。
+- 在审稿件只按作者提供的最新记录维护状态。
 - 其他早期论文的作者顺序保留既有主页记录，未做全部出版商元数据的独立核验。正式投递前可逐篇进一步核对。

@@ -3,9 +3,6 @@ main:
   - title: "Research"
     url: "/#research"
 
-  - title: "Software"
-    url: "/#research-software"
-
   - title: "Publications"
     url: "/#publications"
 
