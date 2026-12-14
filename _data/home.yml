@@ -16,16 +16,16 @@ research:
     title: Catchment states & memory
     description: Field monitoring and water-balance analysis connect rainfall, groundwater response
       and catchment storage to hydrological-state assessment.
-    link: '#current-research'
-    link_label: Current research
+    link: '#paper-bwsd'
+    link_label: Catchment storage study
   - letter: '02'
     color: teal
     category: Forecast & explain
     title: Physics-informed & explainable learning
     description: Physics-informed learning, ensembles and optimization support sparse-data prediction,
       with SHAP interpretation, prediction intervals and temporal or spatial evaluation.
-    link: '#selected-work'
-    link_label: Selected work
+    link: '#paper-velocity'
+    link_label: Debris-flow velocity study
   - letter: '03'
     color: clay
     category: Assess & mitigate
