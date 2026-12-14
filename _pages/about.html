@@ -154,7 +154,7 @@ redirect_from:
 
         {% assign accepted_papers = site.data.publications | where: 'status', 'Accepted' %}
         <div class="research-snapshot" role="group" aria-label="Research record">
-          <a href="#publications"><strong>{{ site.data.publications | size | minus: accepted_papers.size }}</strong><span>Published papers</span></a>
+          <a href="#publications"><strong>{{ site.data.publications | size }}</strong><span>Publications</span></a>
           <a href="#patents"><strong>{{ site.data.patents | size }}</strong><span>Patent records</span></a>
         </div>
 
