@@ -1,18 +1,18 @@
 name: Tianlong Wang
 name_zh: 王天龙
-role: PhD Student · Zhejiang University
-training: Joint PhD student · NTU · September 2024–September 2026
+role: PhD Candidate · Zhejiang University
+training: Joint doctoral research · NTU · 2024–2026
 email: tianlong_wang@zju.edu.cn
 seeking_postdoc: true
 graduation: June 2027
-opportunity_title: Seeking international postdoctoral opportunities
-opportunity_text: I am seeking a postdoctoral position from July 2027, following my expected PhD completion
-  in June 2027. I am interested in hydrological and geohazard prediction, physics-informed learning and
-  interpretable AI, and welcome related interdisciplinary research opportunities.
+opportunity_title: Postdoctoral research
+opportunity_text: >-
+  I welcome interdisciplinary research on forecasting and risk assessment,
+  especially projects that use field measurements to test and improve machine learning models.
 contact_subject: Postdoctoral opportunity · 2027 · Tianlong Wang
-research_profile: I develop physics-informed and explainable machine-learning methods for debris-flow,
-  landslide and hydrological prediction. My research combines hydrological reasoning, residual learning,
-  ensemble optimization and uncertainty analysis, with an emphasis on small catchments and sparse observations.
+research_profile: >-
+  Scientific machine learning for Earth and engineering systems, with applications
+  in hydrology, geohazards, geotechnical engineering, wind energy and power system resilience.
 available_from: July 2027
 cv_updated: 12 December 2026
 cv_download_version: 20261212-georisk

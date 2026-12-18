@@ -1,39 +1,58 @@
 hero:
-  eyebrow: Geohazards · Hydrology · Physics-informed AI
-  headline: Catchment processes.
-  subheadline: Geohazard prediction.
+  headline: Scientific machine learning
+  subheadline: for Earth and engineering systems
   intro_before: I develop
-  intro_focus: physics-informed and explainable prediction methods
-  intro_after: ' for debris flows, landslides and hydrology, connecting field observations,
-    catchment storage and hydrological memory with short-lead forecasting.'
+  intro_focus: physics-informed models, optimization algorithms and open-source Python tools
+  intro_after: >-
+    . I combine field observations with explainable AI to forecast streamflow,
+    predict landslide motion and assess debris-flow hazards. I also study offshore
+    wind generation and power outages during coastal storms.
 research:
-  title: From observations to prediction.
-  intro: 'Small catchments and sparse observations connect three strands of my research.'
+  title: Forecasting and risk assessment
+  intro: >-
+    How can physical knowledge improve predictions when observations are sparse
+    or extreme events are rare?
   topics:
   - letter: '01'
     color: blue
-    category: Observe & understand
-    title: Catchment states & memory
-    description: Field monitoring and water-balance analysis connect rainfall, groundwater response
-      and catchment storage to hydrological-state assessment.
-    link: '#paper-bwsd'
-    link_label: Catchment storage study
+    category: Field monitoring
+    title: Hydrology & early warning
+    description: >-
+      Using 908 days of field observations in Fengshuwan, I developed an indicator
+      of catchment water storage. I use changes in storage to forecast runoff and
+      assess how quickly stream levels may rise.
+    links:
+    - label: Water storage study
+      url: '#paper-bwsd'
+    - label: HydroPIML-RS code
+      url: https://github.com/zjusuge/hydropiml-rs-fengshuwan-case
   - letter: '02'
     color: teal
-    category: Forecast & explain
-    title: Physics-informed & explainable learning
-    description: Physics-informed learning, ensembles and optimization support sparse-data prediction,
-      with SHAP interpretation, prediction intervals and temporal or spatial evaluation.
-    link: '#paper-velocity'
-    link_label: Debris-flow velocity study
+    category: Model development
+    title: Geohazards & geotechnical engineering
+    description: >-
+      I use groundwater and displacement records to forecast landslide motion.
+      For debris flows, I map susceptibility and use physical constraints to
+      estimate sediment volumes after earthquakes.
+    links:
+    - label: Landslide forecasts
+      url: '#paper-rsrl'
+    - label: DOME
+      url: '#paper-dome'
+    - label: GAMMA
+      url: '#paper-source-volume'
   - letter: '03'
     color: clay
-    category: Assess & mitigate
-    title: Hydrology & hazard mitigation
-    description: Collaborative work on siphon drainage, slope stabilization and geotechnical modelling
-      connects hydrological understanding with practical hazard mitigation.
-    link: '#paper-anchor-siphon'
-    link_label: Mitigation research
+    category: Ongoing research
+    title: Wind energy & power system resilience
+    description: >-
+      I investigate when offshore wind can offset shortfalls in onshore generation
+      and how outage forecasts can help planners decide where to send emergency
+      power equipment before coastal storms.
+    detail_title: Study areas and data
+    detail: >-
+      The wind study covers nine coastal regions of China. The emergency planning
+      study compares county priorities with reported outages during ten U.S. hurricanes.
 selected:
 - paper_id: paper-bwsd
   number: '01'
