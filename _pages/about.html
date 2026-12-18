@@ -3,6 +3,7 @@ layout: null
 permalink: /
 title: "Tianlong Wang | Geohazards, Hydrology & Physics-Informed AI"
 description: "Tianlong Wang develops physics-informed and explainable AI for geohazard forecasting, connecting debris flows, landslides, hydrology and algorithm development."
+portrait: /images/portrait-white-shirt.jpg
 author_profile: false
 redirect_from:
   - /about/
@@ -25,13 +26,13 @@ redirect_from:
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ '/' | absolute_url }}">
-  <meta property="og:image" content="{{ '/images/portrait-outdoors.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ page.portrait | absolute_url }}">
   <meta property="og:image:alt" content="Tianlong Wang">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ page.title | escape }}">
   <meta name="twitter:description" content="{{ page.description | escape }}">
-  <meta name="twitter:image" content="{{ '/images/portrait-outdoors.jpg' | absolute_url }}">
+  <meta name="twitter:image" content="{{ page.portrait | absolute_url }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +49,7 @@ redirect_from:
     src="{{ '/assets/js/academic.js' | relative_url }}?v=2"
     defer
   ></script>
-  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261214">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=50b1bf73fa">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":{{ site.data.profile.name | jsonify }},"url":"https://zjusuge.github.io/","jobTitle":"PhD Student","affiliation":[{"@type":"CollegeOrUniversity","name":"Zhejiang University"},{"@type":"CollegeOrUniversity","name":"Nanyang Technological University"}],"sameAs":["https://orcid.org/0000-0002-0598-5481","https://github.com/zjusuge","https://scholar.google.com/citations?user=JNiHto0AAAAJ","https://www.linkedin.com/in/tianlong-wang/"],"knowsAbout":["Debris flows","Catchment hydrology","Physics-informed machine learning","Landslide forecasting"]}
@@ -108,10 +109,10 @@ redirect_from:
           <span class="portrait-frame"><img
             class="portrait"
             id="portrait"
-            src="{{ '/images/portrait-outdoors.jpg' | relative_url }}"
+            src="{{ page.portrait | relative_url }}"
             alt="Portrait of Tianlong Wang"
-            width="80"
-            height="80"
+            width="720"
+            height="960"
             decoding="async"
             fetchpriority="high"
           ></span>
