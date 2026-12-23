@@ -4,8 +4,8 @@
     catchment, China
   authors: Tianlong Wang, Jian Chu, Hao Yang, Hongyue Sun*
   venue: 'Journal of Hydrology: Regional Studies'
-  status: Under review following revision
-  status_as_of: '2026-09-22'
+  status: Under review following second revision
+  status_as_of: '2026-12-23'
   code: https://github.com/zjusuge/hydropiml-rs-fengshuwan-case
 - id: manuscript-readiness
   contribution: Forecasting warning-relevant hydrological states when confirmed debris-flow records are
@@ -15,25 +15,15 @@
   authors: Tianlong Wang, Jian Chu, Jingkun Su, Runting Fan, Hao Yang, Hongyue Sun*
   venue: Bulletin of Engineering Geology and the Environment
   status: Under review
-  status_as_of: '2026-09-22'
+  status_as_of: '2026-12-23'
   code: https://github.com/zjusuge/hydrological-readiness-forecasting
-- id: manuscript-tabpfn
-  contribution: Combining sediment-source information and a pretrained tabular model for small-sample
-    volume prediction.
-  title: Sediment-source information improves small-sample prediction of maximum recorded debris-flow
-    volume with a pretrained tabular model
-  authors: Tianlong Wang, Jian Chu, Yanhui Li, Hao Yang, Hongyue Sun*
-  venue: Stochastic Environmental Research and Risk Assessment
-  status: Under review following revision
-  status_as_of: '2026-09-22'
-  code: https://github.com/zjusuge/TabPFNv2.5-DebrisFlow
 - id: manuscript-cpec
   title: 'An explainable and metaheuristic-optimized machine learning framework for spatial debris flow
     risk prediction: Application to the northern China-Pakistan Economic Corridor'
   authors: Hao Yang, Tianlong Wang*, Haijun Qiu, Nikita Igorevich Fomin, Shuoting Xiao, Pengyue Zhao
   venue: Stochastic Environmental Research and Risk Assessment
   status: Under review following second revision
-  status_as_of: '2026-09-22'
+  status_as_of: '2026-12-23'
   contribution: Explainable, metaheuristic-optimized modelling of spatial debris-flow susceptibility and
     vulnerability.
 - id: manuscript-dynastack
@@ -42,5 +32,17 @@
   authors: Yanhui Li, Tianlong Wang*, Xiaorui Tao
   venue: Journal of Forecasting
   status: Under review following second revision
-  status_as_of: '2026-09-22'
+  status_as_of: '2026-12-23'
   contribution: Explainable and robust ensemble learning for time-series prediction and strategy optimization.
+- id: manuscript-motion-state
+  title: An interpretable motion-state adaptive ensemble for forecasting next-day landslide displacement under complex hydrological forcing
+  authors: Tianlong Wang, Conghui Liu, Jingying Liu, Hao Yang, Hongyue Sun*
+  venue: Engineering Applications of Artificial Intelligence
+  status: Under review
+  status_as_of: '2026-12-23'
+- id: manuscript-outages
+  title: Better forecasts, fairer decisions? AI-based outage prediction and adaptive priority rules for pre-storm backup power assessments in the United States
+  authors: Tianlong Wang, Sixuan Liu*
+  venue: Environmental Impact Assessment Review
+  status: Under review
+  status_as_of: '2026-12-23'

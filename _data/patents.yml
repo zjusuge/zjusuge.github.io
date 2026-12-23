@@ -24,13 +24,14 @@
   link_label: Grant certificate
   grant_date: '2026-10-20'
   url: https://zjusuge.github.io/assets/files/patents/CN117854239B-grant-certificate.pdf
-- number: JP2025113090A
-  year: '2025'
-  status: Published application
+- number: JP7466883B1
+  year: '2024'
+  status: Granted
+  grant_date: '2024-04-15'
   title: Monitoring and Early Warning Method and System for Rainfall-induced Landslides
   authors: H. Sun, X. Wang, Tianlong Wang, R. Tang, R. Luo
-  country: Japan; application 2024-017304
-  url: https://patents.google.com/patent/JP2025113090A/en
+  country: Japan
+  url: https://patents.google.com/patent/JP7466883B1/en
 - number: CN116757323A
   year: '2023'
   status: Published application

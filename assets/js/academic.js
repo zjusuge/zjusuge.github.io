@@ -179,7 +179,7 @@
       });
 
       resultStatus.textContent =
-        `${visibleCount} of ${records.length} publications shown`;
+        `${visibleCount} of ${records.length} records shown`;
 
       emptyState.hidden = visibleCount !== 0;
       scheduleNavigationUpdate();

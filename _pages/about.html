@@ -46,10 +46,10 @@ redirect_from:
     href="{{ '/assets/css/academic.css' | relative_url }}?v=20261214"
   >
   <script
-    src="{{ '/assets/js/academic.js' | relative_url }}?v=2"
+    src="{{ '/assets/js/academic.js' | relative_url }}?v=20261223"
     defer
   ></script>
-  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261218">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261223">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":{{ site.data.profile.name | jsonify }},"url":"https://zjusuge.github.io/","jobTitle":"PhD Candidate","affiliation":{"@type":"CollegeOrUniversity","name":"Zhejiang University"},"sameAs":["https://orcid.org/0000-0002-0598-5481","https://github.com/zjusuge","https://scholar.google.com/citations?user=JNiHto0AAAAJ","https://www.linkedin.com/in/tianlong-wang/"],"knowsAbout":["Scientific machine learning","Hydrology","Landslides","Debris flows","Geotechnical engineering","Wind energy","Power system resilience"]}
@@ -150,7 +150,7 @@ redirect_from:
 
         {% assign accepted_papers = site.data.publications | where: 'status', 'Accepted' %}
         <div class="research-snapshot" role="group" aria-label="Research record">
-          <a href="#publications"><strong>{{ site.data.publications | size }}</strong><span>Publications</span></a>
+          <a href="#publications"><strong>{{ site.data.publications | size | minus: accepted_papers.size }}</strong><span>Publications</span></a>
           <a href="#software"><strong>{{ site.data.software | size }}</strong><span>Code repositories</span></a>
           <a href="#patents"><strong>{{ site.data.patents | size }}</strong><span>Patent records</span></a>
         </div>
@@ -468,6 +468,33 @@ redirect_from:
           {% endfor %}
         </div>
 
+        <section class="method-showcase" id="highlights" aria-labelledby="highlights-title">
+          <h3 id="highlights-title">Research highlights</h3>
+          <ul>
+            {% for item in site.data.home.highlights %}
+            <li>
+              <h4>{{ item.name | escape }} <span>{{ item.title | escape }}</span></h4>
+              <p>{{ item.result | escape }}</p>
+              <div class="method-links">
+                {% if item.paper %}
+                  {% assign study = site.data.publications | where: 'id', item.paper | first %}
+                  <a href="#{{ study.id | escape }}" aria-label="{{ item.name | escape }} paper">Paper ↓</a>
+                {% elsif item.manuscript %}
+                  <a href="{{ '/cv/' | relative_url }}#{{ item.manuscript | escape }}">Under review ↗</a>
+                {% else %}
+                  <span>{{ item.status | escape }}</span>
+                {% endif %}
+                {% if item.code %}
+                  {% assign program = site.data.software | where: 'name', item.code | first %}
+                  {% assign source = program.links | where: 'label', 'Repository' | first %}
+                  <a href="{{ source.url | escape }}" aria-label="{{ item.name | escape }} code on GitHub">Code ↗</a>
+                {% endif %}
+              </div>
+            </li>
+            {% endfor %}
+          </ul>
+        </section>
+
         <details class="software-index" id="software">
           <summary>Research software <span>{{ site.data.software | size }} repositories on GitHub</span></summary>
           <ul>
@@ -495,6 +522,9 @@ redirect_from:
         <p>Journal articles and conference papers.</p>
         {% if accepted_papers.size > 0 %}
         <p class="small">{{ site.data.publications | size | minus: accepted_papers.size }} published · {{ accepted_papers.size }} accepted</p>
+        {% endif %}
+        {% if site.data.cv.selected_manuscripts.size > 0 %}
+        <a class="text-link" href="{{ '/cv/' | relative_url }}#in-review">Manuscripts under review ↗</a>
         {% endif %}
         <p class="small">
           <strong>Bold</strong>: my name.<br>
@@ -551,8 +581,8 @@ redirect_from:
           <li class="publication" id="{{ paper.id | escape }}" data-year="{{ paper.year }}" data-topic="{{ paper.topic | escape }}">
             <div class="paper-year"><time datetime="{{ paper.year }}">{{ paper.year }}</time></div>
             <article class="paper-body">
-              <p class="paper-type">{% if paper.status == 'Accepted' %}Accepted {{ paper.accepted_date | date: '%-d %B %Y' }} · {% endif %}{{ paper.topic | escape }}{% if paper.type == 'Conference paper' %} · Conference paper{% endif %}</p>
-              <h3>{% if paper.links.size > 0 and paper.links[0].pending != true %}<a href="{{ paper.links[0].url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+              <p class="paper-type">{% if paper.status == 'Accepted' %}Accepted{% if paper.accepted_date %} {{ paper.accepted_date | date: '%-d %B %Y' }}{% endif %} · {% endif %}{{ paper.topic | escape }}{% if paper.type == 'Conference paper' %} · Conference paper{% endif %}</p>
+              <h3>{% if paper.links.size > 0 and paper.links[0].pending != true and paper.links[0].label == 'DOI' %}<a href="{{ paper.links[0].url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
               <p class="paper-authors">{{ paper.authors | escape | replace: 'Tianlong Wang', '<strong>Tianlong Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p>
               <p class="paper-venue">{{ paper.venue | escape }}</p>
               <div class="paper-links">{% include paper-links.html paper=paper %}</div>
@@ -582,7 +612,7 @@ redirect_from:
       <div class="section-content">
         <ol class="timeline">
           {% for item in site.data.education %}
-          <li class="timeline-item"><p class="record-date">{{ item.period | escape }}</p><h3>{{ item.institution | escape }}</h3><p class="timeline-role">{{ item.degree | escape }}</p><p class="muted">{{ item.department | escape }}<br>Supervisor(s): <a href="{{ item.supervisor_url | escape }}">{{ item.supervisors | escape }}</a></p></li>
+          <li class="timeline-item"><p class="record-date">{{ item.period | escape }}</p><h3>{{ item.institution | escape }}</h3><p class="timeline-role">{{ item.degree | escape }}</p><p class="muted">{% if item.department %}{{ item.department | escape }}<br>{% endif %}{% if item.supervisor_url %}Supervisor · <a href="{{ item.supervisor_url | escape }}">{{ item.supervisors | escape }}</a>{% else %}Supervisors · {{ item.supervisors | escape }}{% endif %}</p>{% if item.dissertation %}<p class="muted">Doctoral dissertation · <em>{{ item.dissertation | escape }}</em></p>{% endif %}</li>
           {% endfor %}
         </ol>
       </div>

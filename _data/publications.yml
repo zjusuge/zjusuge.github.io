@@ -16,6 +16,19 @@
     url: https://github.com/zjusuge/RSRL-HU
   - label: Data
     url: https://doi.org/10.5281/zenodo.21916040
+- id: paper-tabpfn
+  year: 2026
+  title: Sediment-source information improves small-sample prediction of maximum recorded debris-flow
+    volume with a pretrained tabular model
+  authors: Tianlong Wang, Jian Chu, Yanhui Li, Hao Yang, Hongyue Sun*
+  venue: Stochastic Environmental Research and Risk Assessment
+  type: Journal article
+  topic: Debris flows
+  status: Accepted
+  cv_role: First author
+  links:
+  - label: Code
+    url: https://github.com/zjusuge/TabPFNv2.5-DebrisFlow
 - id: paper-pier-hydrographs
   year: 2026
   title: Numerical bed response around a circular bridge pier under short hydrographs with equal time-integrated inlet velocity and different peak times
@@ -68,7 +81,7 @@
   year: 2026
   title: 'Intelligent Prediction of Post-Seismic Debris Flow Source Volumes: A Physics-Informed Generative
     Deep Learning Framework'
-  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards, 1–29.'
+  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards, 20(2), 789–817.'
   type: Journal article
   topic: Debris flows
   links:
@@ -225,14 +238,14 @@
 - id: paper-11
   year: 2021
   title: Carbon emission forecast of China Transport Industry Based on Grey - Markov
-  venue: International Conference on Computing and Big Data (ICCBD).
+  venue: 2021 International Conference on Cloud Computing, Big Data and Digital Economy (ICCBD), 967–973.
   type: Conference paper
   topic: Algorithms
   links:
   - label: DOI
     url: https://doi.org/10.1109/ICCBD53833.2021.00192
-  authors: Tianlong Wang, J. Wang, X. Shao
-  cv_role: First author
+  authors: Jikai Wang, Tianlong Wang, Xinyan Shao
+  cv_role: Co-first author
 - id: paper-12
   year: 2020
   title: Research on Prediction and Optimization of Slope Deformation in Mining Area

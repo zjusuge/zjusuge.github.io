@@ -51,7 +51,7 @@ for award in data['honors']:
 for paper in data['publications']:
     if paper['id'] in cv_ids:
         require(bool(paper.get('cv_role')),'Missing selected CV author role')
-        require('First' in paper['cv_role'] or 'corresponding' in paper['cv_role'].lower(),'CV selection must show lead authorship')
+        require('first' in paper['cv_role'].lower() or 'corresponding' in paper['cv_role'].lower(),'CV selection must show lead authorship')
 manuscript_ids=set()
 for manuscript in data['manuscripts']:
     for key in ['id','title','authors','venue','status','status_as_of']:
@@ -127,5 +127,20 @@ if len(sys.argv)>1:
                 path=build/unquote(urlparse(href).path).lstrip('/')
                 if urlparse(href).path.endswith('/'):path=path/'index.html'
                 require(path.exists(),f'Missing asset/page: {href}')
-print(f'PASS: {len(ids)} publications, {len(manuscript_ids)} manuscripts, {len(data["funding"])} grants, {len(data["software"])} software projects; selected references valid.')
+accepted_ids = {p['id'] for p in data['publications'] if p.get('status') == 'Accepted'}
+require(not accepted_ids.intersection(cv_ids), 'Accepted papers must not count as published')
+review_ids = data['cv']['selected_manuscripts']
+require(len(review_ids) == len(set(review_ids)) and set(review_ids) <= manuscript_ids,
+        'Review list contains duplicate or unknown manuscripts')
+software_names = {p['name'] for p in data['software']}
+for item in data['home']['highlights']:
+    require(sum(bool(item.get(k)) for k in ('paper','status','manuscript')) == 1,
+            'Each research highlight needs one paper, manuscript or research status')
+    if item.get('paper'):
+        require(item['paper'] in ids, 'Unknown paper in research highlights')
+    if item.get('manuscript'):
+        require(item['manuscript'] in review_ids, 'Research highlight missing its CV entry')
+    if item.get('code'):
+        require(item['code'] in software_names, 'Unknown software in research highlights')
+print(f'PASS: {len(ids)-len(accepted_ids)} published, {len(accepted_ids)} accepted, {len(manuscript_ids)} manuscripts, {len(data["funding"])} grants, {len(data["software"])} software projects; selected references valid.')
 

@@ -16,9 +16,10 @@ selected_publications:
 - paper-12
 - paper-13
 - paper-14
-profile: I develop physics-informed and explainable machine-learning methods for debris-flow, landslide
-  and hydrological prediction. My research combines hydrological reasoning, residual learning, ensemble
-  optimization and uncertainty analysis, with an emphasis on small catchments and sparse observations.
+profile: >-
+  Research combines field surveys and monitoring with physics-informed machine learning,
+  explainable AI and optimization algorithm development. Applications span hydrology,
+  geohazards, geotechnical engineering and energy systems. Open to interdisciplinary collaboration.
 strengths:
 - title: Physics-informed prediction
   text: Water-balance reasoning, hydrological memory and physical consistency constraints for runoff,
@@ -28,6 +29,10 @@ strengths:
     geohazard assessment and sparse-data prediction.
 - title: Evaluation and uncertainty
   text: Chronological and spatial evaluation, robust state estimation and sequential prediction intervals.
+- title: Scientific programming
+  text: Open-source Python packages, automated testing and reproducible workflows for environmental and engineering data.
+- title: Energy and infrastructure
+  text: Offshore wind resource assessment, outage forecasting and adaptive prioritization of backup power assessments.
 selected_reviewing:
 - Journal of Hydrology
 - Acta Geotechnica
@@ -39,6 +44,7 @@ selected_reviewing:
 selected_manuscripts:
 - manuscript-hydropiml
 - manuscript-readiness
-- manuscript-tabpfn
 - manuscript-cpec
 - manuscript-dynastack
+- manuscript-motion-state
+- manuscript-outages

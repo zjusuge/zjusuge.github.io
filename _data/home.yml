@@ -1,12 +1,11 @@
 hero:
   headline: Scientific machine learning
   subheadline: for Earth and engineering systems
-  intro_before: I develop
-  intro_focus: physics-informed models, optimization algorithms and open-source Python tools
+  intro_before: I combine field surveys and monitoring with
+  intro_focus: physics-informed machine learning, explainable AI and optimization
   intro_after: >-
-    . I combine field observations with explainable AI to forecast streamflow,
-    predict landslide motion and assess debris-flow hazards. I also study offshore
-    wind generation and power outages during coastal storms.
+    . I develop algorithms and open-source Python tools for hydrological forecasting,
+    geohazard assessment, geotechnical engineering and energy systems. I welcome interdisciplinary collaborations in Earth science and engineering.
 research:
   title: Forecasting and risk assessment
   intro: >-
@@ -46,13 +45,43 @@ research:
     category: Ongoing research
     title: Wind energy & power system resilience
     description: >-
-      I investigate when offshore wind can offset shortfalls in onshore generation
-      and how outage forecasts can help planners decide where to send emergency
-      power equipment before coastal storms.
+      I study when offshore wind can offset shortfalls in onshore wind and solar
+      generation, and how outage forecasts can guide the choice of counties for
+      backup power assessments before a storm.
     detail_title: Study areas and data
     detail: >-
-      The wind study covers nine coastal regions of China. The emergency planning
-      study compares county priorities with reported outages during ten U.S. hurricanes.
+      The wind study covers 113 periods of low generation across nine coastal regions
+      of China. The outage study tests adaptive priority rules against reported
+      outages during 20 U.S. tropical cyclones.
+highlights:
+- name: BWSD
+  title: Catchment water storage
+  result: Basin Water Storage Degree tracks how much water a catchment retains before storms, drawing on 908 days of field observations.
+  paper: paper-bwsd
+  code: BWSD
+- name: HydroState-Fuse
+  title: Water level forecasting
+  result: Adapted ensemble weights by lead time. In hindcasts, the model had the lowest MAE and RMSE among 59 methods at all three daily lead times.
+  status: Doctoral research
+- name: DS-PHVI
+  title: Multi-objective optimization
+  result: Across 530 paired trials, this dual-surrogate optimizer took 19 evaluations to exceed the mean relative hypervolume that PHVI reached in 24.
+  status: Doctoral research
+- name: HydroPIML-RS
+  title: Runoff and river stage
+  result: Combined physical constraints with residual learning. Next-day test NSE reached 0.50 for runoff and 0.81 for water level.
+  manuscript: manuscript-hydropiml
+  code: HydroPIML-RS
+- name: RSRL-HU
+  title: Landslide motion
+  result: In rolling tests, state estimation and residual learning reduced RMSE for reconstructed displacement rates by 43% relative to gradient boosting.
+  paper: paper-rsrl
+  code: RSRL-HU
+- name: DOME
+  title: Debris-flow susceptibility
+  result: Mapped susceptibility along the northern China–Pakistan Economic Corridor with a mean ROC AUC of 0.966 in spatially blocked cross-validation.
+  paper: paper-dome
+  code: DOME
 selected:
 - paper_id: paper-bwsd
   number: '01'
