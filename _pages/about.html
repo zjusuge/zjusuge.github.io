@@ -49,7 +49,7 @@ redirect_from:
     src="{{ '/assets/js/academic.js' | relative_url }}?v=20261223"
     defer
   ></script>
-  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261223">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}?v=20261223b">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":{{ site.data.profile.name | jsonify }},"url":"https://zjusuge.github.io/","jobTitle":"PhD Candidate","affiliation":{"@type":"CollegeOrUniversity","name":"Zhejiang University"},"sameAs":["https://orcid.org/0000-0002-0598-5481","https://github.com/zjusuge","https://scholar.google.com/citations?user=JNiHto0AAAAJ","https://www.linkedin.com/in/tianlong-wang/"],"knowsAbout":["Scientific machine learning","Hydrology","Landslides","Debris flows","Geotechnical engineering","Wind energy","Power system resilience"]}
@@ -467,33 +467,6 @@ redirect_from:
             </article>
           {% endfor %}
         </div>
-
-        <section class="method-showcase" id="highlights" aria-labelledby="highlights-title">
-          <h3 id="highlights-title">Research highlights</h3>
-          <ul>
-            {% for item in site.data.home.highlights %}
-            <li>
-              <h4>{{ item.name | escape }} <span>{{ item.title | escape }}</span></h4>
-              <p>{{ item.result | escape }}</p>
-              <div class="method-links">
-                {% if item.paper %}
-                  {% assign study = site.data.publications | where: 'id', item.paper | first %}
-                  <a href="#{{ study.id | escape }}" aria-label="{{ item.name | escape }} paper">Paper ↓</a>
-                {% elsif item.manuscript %}
-                  <a href="{{ '/cv/' | relative_url }}#{{ item.manuscript | escape }}">Under review ↗</a>
-                {% else %}
-                  <span>{{ item.status | escape }}</span>
-                {% endif %}
-                {% if item.code %}
-                  {% assign program = site.data.software | where: 'name', item.code | first %}
-                  {% assign source = program.links | where: 'label', 'Repository' | first %}
-                  <a href="{{ source.url | escape }}" aria-label="{{ item.name | escape }} code on GitHub">Code ↗</a>
-                {% endif %}
-              </div>
-            </li>
-            {% endfor %}
-          </ul>
-        </section>
 
         <details class="software-index" id="software">
           <summary>Research software <span>{{ site.data.software | size }} repositories on GitHub</span></summary>

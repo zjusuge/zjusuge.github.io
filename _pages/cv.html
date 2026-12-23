@@ -22,14 +22,6 @@ description: "Tianlong Wang’s academic CV, including scientific machine learni
 {% assign accepted_papers = site.data.publications | where: 'status', 'Accepted' %}
 <section class="profile"><h2>Research profile</h2><p>{{ site.data.cv.profile | escape }}</p>{% include cv-research-summary.html %}</section>
 <section><h2>Education</h2>{% for item in site.data.education %}<div class="entry"><h3>{{ item.institution | escape }} <span class="muted">· {{ item.period | escape }}</span></h3><p>{{ item.degree | escape }}{% if item.department %} · {{ item.department | escape }}{% endif %}</p><p class="muted">{% if item.supervisor_url %}Supervisor · <a href="{{ item.supervisor_url | escape }}">{{ item.supervisors | escape }}</a>{% else %}Supervisors · {{ item.supervisors | escape }}{% endif %}</p>{% if item.dissertation %}<p>Doctoral dissertation · <em>{{ item.dissertation | escape }}</em></p>{% endif %}</div>{% endfor %}</section>
-<section class="cv-highlights">
-  <h2>Research highlights</h2>
-  <ul class="strengths">
-    {% for item in site.data.home.highlights %}
-      <li><strong>{{ item.name | escape }}</strong> · {{ item.result | escape }}{% if item.status %} <em>({{ item.status | escape }})</em>{% endif %}</li>
-    {% endfor %}
-  </ul>
-</section>
 <section><h2>Research competencies</h2><ul class="strengths">{% for item in site.data.cv.strengths %}<li><strong>{{ item.title | escape }}:</strong> {{ item.text | escape }}</li>{% endfor %}</ul></section>
 {% if accepted_papers.size > 0 %}
 <section class="cv-accepted">
