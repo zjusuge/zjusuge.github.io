@@ -14,7 +14,7 @@
     url: https://doi.org/10.1080/17499518.2026.2779854
   - label: Code
     url: https://github.com/zjusuge/RSRL-HU
-  - label: Data record
+  - label: Data
     url: https://doi.org/10.5281/zenodo.21916040
 - id: paper-pier-hydrographs
   year: 2026
