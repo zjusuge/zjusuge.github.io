@@ -2,16 +2,16 @@
   year: 2026
   title: Robust state estimation and hydrology-informed residual learning for landslide displacement forecasting
   authors: Tianlong Wang, Jian Chu, Hao Yang, Hongyue Sun*
-  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards'
+  venue: 'Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards, 1–20.'
   type: Journal article
   topic: Geotechnics
-  status: Accepted
+  status: Published
   accepted_date: '2026-12-11'
+  published_date: '2026-12-22'
   cv_role: First author
   links:
   - label: DOI
     url: https://doi.org/10.1080/17499518.2026.2779854
-    pending: true
   - label: Code
     url: https://github.com/zjusuge/RSRL-HU
   - label: Data record (restricted)
