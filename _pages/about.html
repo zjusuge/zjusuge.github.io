@@ -492,13 +492,6 @@ redirect_from:
       <div class="section-heading">
         <p class="eyebrow">01 / Research output</p>
         <h2 id="publications-title">Publications</h2>
-        <p>Journal articles and conference papers.</p>
-        {% if accepted_papers.size > 0 %}
-        <p class="small">{{ site.data.publications | size | minus: accepted_papers.size }} published · {{ accepted_papers.size }} accepted</p>
-        {% endif %}
-        {% if site.data.cv.selected_manuscripts.size > 0 %}
-        <a class="text-link" href="{{ '/cv/' | relative_url }}#in-review">Manuscripts under review ↗</a>
-        {% endif %}
         <p class="small">
           <strong>Bold</strong>: my name.<br>
           <sup>*</sup>: corresponding author, where indicated.
